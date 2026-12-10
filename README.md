@@ -1,8 +1,10 @@
 # RENOCUU - Renoir 8 CU unlock
 
 Phisicaly renoir has 8 CUs in the silicon. Some are disabled depending on the CPU.
-This patch to linux `amdgpu` driver masks the disable bits from firmware enabling
+This patch to linux `amdgpu` driver masks the disable bits from firmware, enabling
 full 8 CUs.
+
+Patch is tested against kernel 7.3.5
 
 Ive tried to enable more than 8 CUs but it has no effect, reported CU count caps
 out at 8. It doesnt lead to any hangs or instability, so you can try and play with
